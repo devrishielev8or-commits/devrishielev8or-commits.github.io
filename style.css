@@ -567,3 +567,8 @@ article.post:hover{transform:none;border-color:var(--line)}
   @media (max-width:560px){html[lang="kn"] .stage .side,html[lang="mr"] .stage .side{width:160px}html[lang="kn"] .stage .side b{font-size:12.5px}}
 
   .tnote{margin:16px 0 0;font-size:12px;line-height:1.6;color:var(--muted);text-align:center}
+
+/* disabled 'coming soon' card in What I teach */
+.card.is-soon{position:relative;opacity:.55;filter:grayscale(.35);pointer-events:none}
+.card.is-soon h3{padding-right:110px}
+@media (max-width:600px){.card.is-soon h3{padding-right:0;margin-top:22px}}
