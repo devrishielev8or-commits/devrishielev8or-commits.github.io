@@ -611,3 +611,10 @@ article.post:hover{transform:none;border-color:var(--line)}
 html:is([lang="hi"],[lang="mr"],[lang="kn"]) .abhero h1{font-size:clamp(36px,5vw,64px)}
 @media (max-width:900px){.abhero{grid-template-columns:1fr}}
 @media (max-width:560px){.hat{grid-template-columns:1fr}}
+/* footer on phones: one centred column */
+@media (max-width:700px){
+  footer{padding:32px 0 30px}
+  footer .wrap{flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center}
+  footer .fcontact{flex-direction:column;align-items:center;gap:4px}
+  footer .fcontact a{padding:8px 6px}
+}
