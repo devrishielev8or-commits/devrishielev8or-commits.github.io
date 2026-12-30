@@ -25,7 +25,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(-
 .rshade{display:none}
 .rpages{flex:1;min-width:0;padding:26px 16px 60px;overflow-x:auto}
 .pgx{position:relative;width:calc(min(860px,100%)*var(--z,1));aspect-ratio:1241/1754;margin:0 auto 20px;background:#fff;border-radius:4px;box-shadow:0 14px 36px -22px rgba(11,27,58,.55);overflow:hidden}
-.pgx img{display:block;width:100%;height:100%}
+.pgx img{display:block;width:100%;height:100%;object-fit:contain}
 .pgx .st{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;color:#51627F;background:#fff}
 .pgx.ok .st{display:none}
 .pgx .st button{height:40px;padding:0 18px;border:0;border-radius:99px;background:#1F6BFF;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}
