@@ -34,7 +34,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20">
 <script>
   try{var t=localStorage.getItem('rb-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}
 </script>
@@ -44,13 +44,14 @@
 
 <header id="hdr">
   <div class="wrap bar">
-    <a class="logo" href="index.html" aria-label="Rishi Bawankule, home"><img class="lgfull lgl" src="logo/logo-light.png" alt="" width="170" height="80"><img class="lgfull lgd" src="logo/logo-dark.png" alt="" width="170" height="80"><img class="lgmark lgl" src="logo/rb-light.png" alt="" width="59" height="44"><img class="lgmark lgd" src="logo/rb-dark.png" alt="" width="59" height="44"></a>
+    <a class="logo" href="/" aria-label="Rishi Bawankule, home"><img class="lgfull lgl" src="logo/logo-light.png" alt="" width="170" height="80"><img class="lgfull lgd" src="logo/logo-dark.png" alt="" width="170" height="80"><img class="lgmark lgl" src="logo/rb-light.png" alt="" width="59" height="44"><img class="lgmark lgd" src="logo/rb-dark.png" alt="" width="59" height="44"></a>
     <nav class="pillnav" aria-label="Main">
-      <a class="l" href="tools.html" data-i18n="nav.tools">Tools</a>
-      <a class="l" href="blueprints.html" data-i18n="nav.bp">Blueprints</a>
-      <a class="l" href="roadmaps.html" data-i18n="nav.rm">Roadmaps</a>
-      <a class="l" href="blog.html" data-i18n="nav.blog">Blog</a>
-      <a class="l" href="about.html" data-i18n="nav.about">About</a>
+      <a class="l" href="tools" data-i18n="nav.tools">Tools</a>
+      <a class="l" href="blueprints" data-i18n="nav.bp">Blueprints</a>
+      <a class="l" href="roadmaps" data-i18n="nav.rm">Roadmaps</a>
+      <a class="l" href="guidebook" data-i18n="nav.gb">Guidebook</a>
+      <a class="l" href="blog" data-i18n="nav.blog">Blog</a>
+      <a class="l" href="about" data-i18n="nav.about">About</a>
     </nav>
     <div class="acts">
       <button class="ib" id="langBtn" type="button" aria-label="Change language">
@@ -66,11 +67,12 @@
   </div>
   <div class="mnav" id="mnav">
     <div class="wrap">
-      <a class="ml" href="tools.html" data-i18n="nav.tools">Tools</a>
-      <a class="ml" href="blueprints.html" data-i18n="nav.bp">Blueprints</a>
-      <a class="ml" href="roadmaps.html" data-i18n="nav.rm">Roadmaps</a>
-      <a class="ml" href="blog.html" data-i18n="nav.blog">Blog</a>
-      <a class="ml" href="about.html" data-i18n="nav.about">About</a>
+      <a class="ml" href="tools" data-i18n="nav.tools">Tools</a>
+      <a class="ml" href="blueprints" data-i18n="nav.bp">Blueprints</a>
+      <a class="ml" href="roadmaps" data-i18n="nav.rm">Roadmaps</a>
+      <a class="ml" href="guidebook" data-i18n="nav.gb">Guidebook</a>
+      <a class="ml" href="blog" data-i18n="nav.blog">Blog</a>
+      <a class="ml" href="about" data-i18n="nav.about">About</a>
     </div>
   </div>
 </header>
@@ -149,25 +151,25 @@
         <h2 data-i18n="explore.h">Tools, blueprints and roadmaps to guide you.</h2>
       </div>
       <div class="grid4">
-        <a class="card tease rv d1" href="tools.html">
+        <a class="card tease rv d1" href="tools">
           <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
           <h3 data-i18n="nav.tools">Tools</h3>
           <p data-i18n="tools.h">Simple tools to build your brand faster.</p>
           <span class="go"><span data-i18n="go">Open page</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
-        <a class="card tease rv d2" href="blueprints.html">
+        <a class="card tease rv d2" href="blueprints">
           <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
           <h3 data-i18n="nav.bp">Blueprints</h3>
           <p data-i18n="bp.h">Ready-made plans you can follow.</p>
           <span class="go"><span data-i18n="go">Open page</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
-        <a class="card tease rv d3" href="roadmaps.html">
+        <a class="card tease rv d3" href="roadmaps">
           <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/></svg></div>
           <h3 data-i18n="nav.rm">Roadmaps</h3>
           <p data-i18n="rm.h">Know exactly what to do, week by week.</p>
           <span class="go"><span data-i18n="go">Open page</span> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
-        <a class="card tease rv d3" href="blog.html">
+        <a class="card tease rv d3" href="blog">
           <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
           <h3 data-i18n="nav.blog">Blog</h3>
           <p data-i18n="blog.h">Notes and ideas on building a personal brand.</p>
@@ -197,7 +199,7 @@
       <div class="band rv">
         <div class="av big">RB</div>
         <div><h3 data-i18n="about.h">Helping people find their value.</h3><p data-i18n="about.p2">Every person has a value worth sharing. Here you learn how to find it, shape it and get more people to see it.</p></div>
-        <a class="btn primary" href="about.html"><span data-i18n="about.more">More about me</span></a>
+        <a class="btn primary" href="about"><span data-i18n="about.more">More about me</span></a>
       </div>
     </div>
   </section>
@@ -205,7 +207,7 @@
 
 <footer>
   <div class="wrap">
-    <a class="flogo" href="index.html" aria-label="Rishi Bawankule, home"><img class="lgl" src="logo/logo-light.png" alt="" width="180" height="85"><img class="lgd" src="logo/logo-dark.png" alt="" width="180" height="85"></a>
+    <a class="flogo" href="/" aria-label="Rishi Bawankule, home"><img class="lgl" src="logo/logo-light.png" alt="" width="180" height="85"><img class="lgd" src="logo/logo-dark.png" alt="" width="180" height="85"></a>
     <nav class="fcontact" aria-label="Contact">
       <a href="mailto:rishibawankule@gmail.com">rishibawankule@gmail.com</a>
       <a href="https://www.instagram.com/_rishi.fx/" target="_blank" rel="noopener">Instagram @_rishi.fx</a>
@@ -231,6 +233,6 @@
     <p class="tnote">Translations may have small mistakes.<br>अनुवाद में छोटी गलतियाँ हो सकती हैं।<br>भाषांतरात छोट्या चुका असू शकतात.</p>
   </div>
 </div>
-<script src="site.js"></script>
+<script src="site.js?v=20"></script>
 </body>
 </html>
